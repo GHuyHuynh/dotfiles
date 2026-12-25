@@ -1,0 +1,8 @@
+# Allowlist: ignore everything, then list the files that may be public.
+*
+!.gitignore
+!.chezmoiignore
+!README.md
+!dot_claude/
+!dot_claude/settings.json
+!dot_claude/executable_statusline.sh

@@ -1,0 +1,2 @@
+# Repo-only files that chezmoi must not copy into the home folder.
+README.md
